@@ -3,7 +3,6 @@ body{
 }
 table{
     justify-self: center;
-    border: 5px solid rgb(37, 3, 3);
     background-color: antiquewhite;
 }
 #configuration_container{
@@ -20,9 +19,13 @@ table{
     padding: 50px;
 }
 
-td{
-    background-color: rgb(46, 199, 179);
-    color: black;
+td {
+    background-color: white;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
     font-weight: bold;
-    padding: 5px;
+    text-align: center;
 }
